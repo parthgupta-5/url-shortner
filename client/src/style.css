@@ -58,12 +58,10 @@ nav {
   letter-spacing: -1.8px;
 }
 .nav-actions,
-.nav-actions a,
 .options,
 .primary,
 .action,
 .qr a,
-footer a,
 .result small,
 .clicks,
 .row-actions {
@@ -78,11 +76,6 @@ footer a,
 }
 .nav-actions button {
   padding: 8px;
-}
-.divider {
-  width: 1px;
-  height: 18px;
-  background: var(--line);
 }
 button,
 a {
@@ -129,7 +122,7 @@ a:hover {
   height: auto;
   object-fit: contain;
 }
-.composer,
+
 .result {
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -232,22 +225,6 @@ h2 span {
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0;
-}
-.empty {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  border-block: 1px solid var(--line);
-  padding: 24px 0;
-}
-.icon-box {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--wash);
 }
 .empty p,
 .link-detail p,
@@ -358,7 +335,7 @@ a {
     top: 46px;
     width: 29%;
   }
-  .composer,
+
   .result {
     padding: 19px 16px 16px;
   }
@@ -384,9 +361,6 @@ a {
   }
   .extra {
     grid-template-columns: 1fr;
-  }
-  .empty {
-    padding: 20px 0;
   }
   .desktop-break {
     display: none;

@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import {
-  Github,
   ArrowUpRight,
   Sun,
   Moon,
-  Link2,
   Trash2,
   MousePointer2,
   RefreshCw,
@@ -13,7 +11,6 @@ import { CreateForm } from "./components/CreateForm";
 import { CopyButton, Result } from "./components/LinkActions";
 import { historyKey, readHistory, request, type Owned } from "./links";
 
-const github = "https://github.com/parthgupta-5/url-shortner";
 export default function App() {
   const [theme, setTheme] = useState(
     document.documentElement.dataset.theme || "light",
@@ -123,10 +120,6 @@ export default function App() {
             Shorten.
           </a>
           <div className="nav-actions">
-            <a href={github} target="_blank" rel="noreferrer">
-              <Github size={16} /> GitHub <ArrowUpRight size={12} />
-            </a>
-            <span className="divider" />
             <button
               onClick={toggle}
               aria-label={
@@ -186,13 +179,8 @@ export default function App() {
           </div>
           {links.length === 0 ? (
             <div className="empty">
-              <div className="icon-box">
-                <Link2 size={24} />
-              </div>
-              <div>
-                <strong>No links yet</strong>
-                <p>Your shortened links will appear here.</p>
-              </div>
+              <strong>No links yet</strong>
+              <p>Your shortened links will appear here.</p>
             </div>
           ) : (
             <ul>
@@ -259,9 +247,6 @@ export default function App() {
       </main>
       <footer className="shell">
         <span>© {new Date().getFullYear()} Shorten.</span>
-        <a href={github} target="_blank" rel="noreferrer">
-          Source code <ArrowUpRight size={13} />
-        </a>
       </footer>
     </>
   );
