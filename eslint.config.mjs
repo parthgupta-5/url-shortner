@@ -1,9 +1,9 @@
-import js from '@eslint/js';
-import ts from 'typescript-eslint';
-import globals from 'globals';
+import js from "@eslint/js";
+import ts from "typescript-eslint";
+import globals from "globals";
 export default [
-  { ignores: ['**/dist/**','**/node_modules/**','test-results/**'] },
+  { ignores: ["**/dist/**", "**/node_modules/**", "test-results/**"] },
   js.configs.recommended,
   ...ts.configs.recommended,
-  { languageOptions:{ globals:{ ...globals.browser,...globals.node } } },
+  { languageOptions: { globals: { ...globals.browser, ...globals.node } } },
 ];

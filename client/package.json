@@ -1,1 +1,24 @@
-{"name":"shorten-web","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build"},"dependencies":{"react":"^19","react-dom":"^19","lucide-react":"^0.562.0","qrcode":"^1.5"},"devDependencies":{"vite":"^7","@vitejs/plugin-react":"^5","tailwindcss":"^4","@tailwindcss/vite":"^4","@types/qrcode":"^1","@types/react":"^19","@types/react-dom":"^19"}}
+{
+  "name": "shorten-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.562.0",
+    "qrcode": "^1.5"
+  },
+  "devDependencies": {
+    "vite": "^7",
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "@types/qrcode": "^1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}
