@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: shorten-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev --workspace=server
+    startCommand: npm start --workspace=server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.20.0"
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: TRUST_PROXY_HOPS
+        value: "1"
