@@ -25,7 +25,7 @@ The browser generates a fresh 256-bit ownership key for each link. It keeps this
 | server/test | HTTP integration tests backed by a temporary MongoDB process |
 | e2e | Chrome tests for the full browser workflow |
 | docs | Screenshots from the running app |
-| render.yaml / vercel.json | Backend and frontend deployment settings |
+| render.yaml / client/vercel.json | Backend and frontend deployment settings |
 
 ## Run locally
 
@@ -87,7 +87,7 @@ The integration suite downloads a MongoDB binary on first use and creates a disp
 
 1. In Atlas, create a free cluster, a database user with read/write access to the **shorten** database, and a network access list covering the Render service's outbound addresses. Use the driver's connection string with `/shorten` before the query string.
 2. Import this repository into Render as a Blueprint. The root `render.yaml` provisions the Node web service. Set `MONGODB_URI` as a secret and `CLIENT_ORIGIN` to the Vercel production origin. Copy the assigned HTTPS Render origin.
-3. Import the repository into Vercel on the Hobby plan, use the repository root and the checked-in `vercel.json`. Set `VITE_API_URL` to the Render origin before building. Redeploy after changing this value.
+3. Import the repository into Vercel on the Hobby plan, select **client** as the root directory and the Vite preset. Set `VITE_API_URL` to the Render origin before building. Redeploy after changing this value.
 4. Verify Render's `/api/health`, create a link from the production frontend, follow it, refresh the click count, then delete it. If the Vercel origin changes, update Render's CORS setting.
 
 Free hosting can take longer to respond after inactivity. Keep the API on one instance with the included in-process rate limiter.
