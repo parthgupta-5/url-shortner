@@ -1,0 +1,1 @@
+{"name":"shorten-api","private":true,"type":"module","scripts":{"dev":"node --watch --env-file-if-exists=.env src/index.js","start":"node --env-file-if-exists=.env src/index.js","test":"node --test"},"dependencies":{"cors":"^2","express":"^5","express-rate-limit":"^8","helmet":"^8","mongoose":"^9"},"devDependencies":{"mongodb-memory-server-core":"^10","supertest":"^7"}}
