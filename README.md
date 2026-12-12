@@ -1,5 +1,7 @@
 # Shorten.
 
+Live demo: https://url-shortner-azure-kappa.vercel.app/
+
 A personal link shortener with custom aliases, optional expiration, QR downloads and click counts. A browser can manage the links it creates without signing in.
 
 ![Shorten desktop homepage in light mode](docs/desktop.png)
